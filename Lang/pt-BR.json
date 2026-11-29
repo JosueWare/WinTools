@@ -1,14 +1,21 @@
 {
     "common": {
         "actions": {
-            "boolOptions": "[S] Sim / [N] Não"
+            "boolOptions": "[S] Sim / [N] Não",
+            "pressAnyKey": "Pressione qualquer tecla..."
         }
     },
     "errors": {
-        "invalidOption": "Resposta Inválida"
+        "invalidOption": "Resposta Inválida",
+        "notFound": {
+            "cmd": {
+                "pwsh": "O comando 'pwsh.exe' não foi encontrado",
+                "winget": "O comando 'winget.exe' não foi encontrado"
+            }
+        }
     },
-    "file": {
-        "menu": {
+    "script": {
+        "Menu": {
             "labelOptions": "Opções:",
             "optionsList": [
                 "        [1] Reparação do Windows",

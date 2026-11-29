@@ -1,20 +1,25 @@
 {
     "common": {
         "actions": {
-            "boolOptions": ""
+            "boolOptions": "[S] Sim / [N] Não"
         }
     },
-    "menu": {
-        "promptOption": "    Opções:",
-        "invalidOption": "    Resposta Inválida",
-        "listOptions": [
-            "        [1] Reparação do Windows",
-            "        [2] Procurar por atualizações de Software",
-            "        [3] Limpar arquivos temporários",
-            "        [4] Otimizar unidades (Em breve)",
-            "        [5] Acessar BIOS",
-            "",
-            "    [X] Sair"
-        ]
+    "errors": {
+        "invalidOption": "Resposta Inválida"
+    },
+    "file": {
+        "menu": {
+            "labelOptions": "Opções:",
+            "optionsList": [
+                "        [1] Reparação do Windows",
+                "        [2] Procurar por atualizações de Software",
+                "        [3] Limpar arquivos temporários",
+                "        [4] Otimizar unidades (Em breve)",
+                "        [5] Acessar BIOS",
+                "",
+                "    [X] Sair"
+
+            ]
+        }
     }
 }

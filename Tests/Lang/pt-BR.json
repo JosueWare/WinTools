@@ -1,8 +1,19 @@
 {
     "common": {
+        "warningLabel": "AVISO",
         "actions": {
             "boolOptions": "[S] Sim / [N] Não",
-            "pressAnyKey": "Pressione qualquer tecla..."
+            "pressAnyKey": "Pressione qualquer tecla...",
+            "shutdowning": "Desligando..",
+            "restarting": "Reiniciando.."
+        },
+        "quest": {
+            "backToMainMenu": "Deseja voltar ao início?",
+            "shutdownComputer": "Deseja desligar o computador agora?",
+            "restartComputer": "Deseja reiniciar o computador agora?"
+        },
+        "exclaimer": {
+            "saveYourItems": "Salve seus itens da sua área de trabalho"
         }
     },
     "errors": {
@@ -12,11 +23,17 @@
                 "pwsh": "O comando 'pwsh.exe' não foi encontrado",
                 "winget": "O comando 'winget.exe' não foi encontrado"
             }
-        }
+        },
+        "secureBootInactive": "Sua placa-mãe suporta a interface UEFI porém o SecureBoot está desativado",
+        "notSuportedUEFI": [
+            "A BIOS de sua placa-mãe não é compatível com a interface UEFI",
+            "Sua placa-mãe está configurado no modo 'BIOsLegacy' (Herdado)"
+        ]
     },
     "mainMenu": {
         "labelOptions": "Opções:",
         "optionsList": [
+            "",
             "        [1] Reparação do Windows",
             "        [2] Procurar por atualizações de Software",
             "        [3] Limpar arquivos temporários",

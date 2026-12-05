@@ -1,5 +1,6 @@
 {
     "common": {
+        "optionAvailableSoon": "Opção disponível em breve",
         "warningLabel": "AVISO",
         "actions": {
             "boolOptions": "[S] Sim / [N] Não",
@@ -9,8 +10,17 @@
         },
         "quest": {
             "backToMainMenu": "Deseja voltar ao início?",
-            "shutdownComputer": "Deseja desligar o computador agora?",
-            "restartComputer": "Deseja reiniciar o computador agora?"
+            "shutdownComputerNow": "Deseja desligar o computador agora?",
+            "restartComputerNow": "Deseja reiniciar o computador agora?",
+            "selectRepairType": [
+                "    Deseja fazer uma verificação de integridade",
+                "    do Windows ou uma Reparação completa",
+                "    da imagem do sistema?"
+            ],
+            "options": {
+                "verification": "[1]. Verificação   (sfc /scannow)",
+                "repair": "[2]. Reparação     (DISM.exe)"
+            }
         },
         "exclaimer": {
             "saveYourItems": "Salve seus itens da sua área de trabalho"
@@ -19,7 +29,7 @@
     "errors": {
         "invalidOption": "Resposta Inválida",
         "notFound": {
-            "cmd": {
+            "command": {
                 "pwsh": "O comando 'pwsh.exe' não foi encontrado",
                 "winget": "O comando 'winget.exe' não foi encontrado"
             }

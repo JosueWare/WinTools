@@ -4,11 +4,21 @@ Set-Location "$PSScriptRoot/../.."
 $pathMainScript = Resolve-Path "Scripts/Main/Menu.ps1"
 
 # Startup scripts
-. "Scripts/Config/DefaultFolders.ps1"
-. "Scripts/Config/Git-Branch.ps1"
+
+    <# dot sourcing #>
+    . "Scripts/Config/Git-Branch.ps1"
+
+    <# call operator #>
+    & "Scripts/Config/DefaultFolders.ps1"
 
 # Startup Modules
-Import-Module "./Scripts/Config/Modules/Tab.psm1"
+try {
+    Import-Module "./Scripts/Config/Modules/Tab.psm1"
+}
+catch {
+    Write-Host "    Erro ao carregar módulos" -ForegroundColor Red
+    exit
+}
 
 # Set aliases
 Set-Alias tab4 Write-Tab4

@@ -11,7 +11,7 @@
 
 ## Scripts traduzidos para pt-BR
 - [ ] `Menu.ps1`
-- [ ] `BIOS-Access.ps1`
+- [x] `BIOS-Access.ps1`
 - [ ] `Defrag.ps1`
 - [ ] `SearchUpdateApps.ps1`
 - [ ] `SelectRepairType`

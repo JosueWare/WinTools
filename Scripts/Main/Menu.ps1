@@ -9,7 +9,7 @@ $pathMainScript = Resolve-Path "Scripts/Main/Menu.ps1"
     . "Scripts/Config/Git-Branch.ps1"
 
     <# call operator #>
-    & "Scripts/Config/DefaultFolders.ps1"
+    & "Scripts/Config/Default.ps1"
 
 # Startup Modules
 try {

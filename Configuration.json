@@ -1,0 +1,7 @@
+{
+    "common": {
+        "folders": [
+            ".PRIVATE", "Logs"
+        ]
+    }
+}
